@@ -1,8 +1,6 @@
 # Elegance
 
-React components for any website or app, for people and the agents they build with.
-
-Built on [Base UI](https://base-ui.com) and Tailwind CSS v4. Components install as source, so the code is yours to edit.
+Beautifully elegant React components, built with [Base UI](https://base-ui.com) and Tailwind CSS v4. Install them with the shadcn CLI and edit the source in your project.
 
 ## Install
 
