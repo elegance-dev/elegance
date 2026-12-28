@@ -1,0 +1,2541 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "elegance",
+  "homepage": "https://elegance.dev",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:style",
+      "title": "Elegance, ink",
+      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "extends": "none",
+      "dependencies": [
+        "@fontsource-variable/red-hat-text",
+        "@fontsource-variable/red-hat-display",
+        "@fontsource-variable/red-hat-mono"
+      ]
+    },
+    {
+      "name": "theme-moss",
+      "type": "registry:style",
+      "title": "Elegance, moss",
+      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "extends": "none",
+      "dependencies": [
+        "@fontsource-variable/red-hat-text",
+        "@fontsource-variable/red-hat-display",
+        "@fontsource-variable/red-hat-mono"
+      ]
+    },
+    {
+      "name": "theme-cobalt",
+      "type": "registry:style",
+      "title": "Elegance, cobalt",
+      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "extends": "none",
+      "dependencies": [
+        "@fontsource-variable/red-hat-text",
+        "@fontsource-variable/red-hat-display",
+        "@fontsource-variable/red-hat-mono"
+      ]
+    },
+    {
+      "name": "theme-plum",
+      "type": "registry:style",
+      "title": "Elegance, plum",
+      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "extends": "none",
+      "dependencies": [
+        "@fontsource-variable/red-hat-text",
+        "@fontsource-variable/red-hat-display",
+        "@fontsource-variable/red-hat-mono"
+      ]
+    },
+    {
+      "name": "theme-rust",
+      "type": "registry:style",
+      "title": "Elegance, rust",
+      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "extends": "none",
+      "dependencies": [
+        "@fontsource-variable/red-hat-text",
+        "@fontsource-variable/red-hat-display",
+        "@fontsource-variable/red-hat-mono"
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:component",
+      "title": "Button",
+      "description": "Five variants, three sizes, and pending and done states that keep the width.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/button.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-button",
+      "type": "registry:component",
+      "title": "Icon button",
+      "description": "A button that shows only an icon, with a required name and tooltip.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/icon-button.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/icon-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-group",
+      "type": "registry:component",
+      "title": "Button group",
+      "description": "Joins buttons, menus and inputs into one outline.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/button-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/button-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "action-bar",
+      "type": "registry:component",
+      "title": "Action bar",
+      "description": "Joined actions along the lower edge of a card, dialog or panel.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/action-bar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/action-bar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "type": "registry:component",
+      "title": "Menu",
+      "description": "Actions that open from a button, with submenus, checks and shortcuts.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/hover-press.json",
+        "https://elegance.dev/r/joined.json",
+        "https://elegance.dev/r/key-names.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/menu.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:component",
+      "title": "Toggle",
+      "description": "One setting that is on or off, as text or as an icon, in two sizes.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/toggle.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/toggle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "link",
+      "type": "registry:component",
+      "title": "Link",
+      "description": "Text links in a sentence or on their own, to a new tab or to a file.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/link.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/link.tsx"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:component",
+      "title": "Copy button",
+      "description": "Copies a value and confirms in place. As an icon, with text, or beside the value.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/copy-button.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/copy-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "split-button",
+      "type": "registry:component",
+      "title": "Split button",
+      "description": "A main action joined to a menu of related ones.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/split-button.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/split-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:component",
+      "title": "Context menu",
+      "description": "The actions for an item, on right click and long press.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/context-menu.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/context-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:component",
+      "title": "Menubar",
+      "description": "Menus side by side in one bar, as in desktop software.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/menubar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/menubar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "toolbar",
+      "type": "registry:component",
+      "title": "Toolbar",
+      "description": "Grouped tools in one bar. What does not fit moves into a menu.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/key-names.json",
+        "https://elegance.dev/r/menu.json",
+        "https://elegance.dev/r/select.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/toolbar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/toolbar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "theme-switcher",
+      "type": "registry:component",
+      "title": "Theme switcher",
+      "description": "Light, dark or the same as the system, as a group or an icon menu.",
+      "dependencies": [
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/menu.json",
+        "https://elegance.dev/r/toggle-group.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/theme-switcher.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/theme-switcher.tsx"
+        }
+      ]
+    },
+    {
+      "name": "back-to-top",
+      "type": "registry:component",
+      "title": "Back to top",
+      "description": "A button that appears after scrolling down a long page.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/back-to-top.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/back-to-top.tsx"
+        }
+      ]
+    },
+    {
+      "name": "message",
+      "type": "registry:component",
+      "title": "Message",
+      "description": "A message from a person or an assistant, with files, text that is still arriving, and errors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/alert.json",
+        "https://elegance.dev/r/answer-text.json",
+        "https://elegance.dev/r/attachment.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/expandable-text.json",
+        "https://elegance.dev/r/shimmer-text.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/message.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/message.tsx"
+        }
+      ]
+    },
+    {
+      "name": "message-list",
+      "type": "registry:component",
+      "title": "Message list",
+      "description": "Keeps to the newest message, lets people scroll away, and separates the days.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/pending-action.json",
+        "https://elegance.dev/r/separator.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/message-list.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/message-list.tsx"
+        }
+      ]
+    },
+    {
+      "name": "questionnaire",
+      "type": "registry:component",
+      "title": "Questionnaire",
+      "description": "A few questions asked one at a time, with choices, free text and a summary at the end.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/card.json",
+        "https://elegance.dev/r/checkbox.json",
+        "https://elegance.dev/r/description-list.json",
+        "https://elegance.dev/r/focus-field.json",
+        "https://elegance.dev/r/item.json",
+        "https://elegance.dev/r/kbd.json",
+        "https://elegance.dev/r/pending-action.json",
+        "https://elegance.dev/r/radio-group.json",
+        "https://elegance.dev/r/textarea.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/questionnaire.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/questionnaire.tsx"
+        }
+      ]
+    },
+    {
+      "name": "answer-text",
+      "type": "registry:lib",
+      "title": "Answer text",
+      "description": "Draws a written answer safely while it is still arriving.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/code-block.json",
+        "https://elegance.dev/r/link.json",
+        "https://elegance.dev/r/prose.json",
+        "https://elegance.dev/r/table.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/answer-text.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/answer-text.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "type": "registry:lib",
+      "title": "Chart parts",
+      "description": "Axes, legends, tooltips and keyboard reading shared by every chart.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/chart.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "line-chart",
+      "type": "registry:component",
+      "title": "Line chart",
+      "description": "Change over time, for one or more series.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/chart.json",
+        "https://elegance.dev/r/chart-extra.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/line-chart.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chart-extra",
+      "type": "registry:lib",
+      "title": "Chart helpers",
+      "description": "Bars, label fitting, legends with amounts, and loading states that several charts share.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/chart.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/chart-extra.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/chart-extra.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bar-chart",
+      "type": "registry:component",
+      "title": "Bar chart",
+      "description": "Amounts side by side, stacked or as shares, vertical or horizontal.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/chart.json",
+        "https://elegance.dev/r/chart-extra.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/bar-chart.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "donut-chart",
+      "type": "registry:component",
+      "title": "Donut chart",
+      "description": "The parts of a whole, with the total in the middle.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/chart.json",
+        "https://elegance.dev/r/chart-extra.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/donut-chart.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/donut-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:component",
+      "title": "Sparkline",
+      "description": "A small line, area or row of bars beside a figure.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/chart.json",
+        "https://elegance.dev/r/chart-extra.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/sparkline.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/sparkline.tsx"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:component",
+      "title": "Select",
+      "description": "One choice from a list, inside one continuous outline.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/joined.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/select.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/select.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:component",
+      "title": "Checkbox",
+      "description": "On, off or partly on, alone or with a label and a note.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/checkbox.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/checkbox.tsx"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:component",
+      "title": "Radio group",
+      "description": "One choice from a short list that stays visible.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/radio-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/radio-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:component",
+      "title": "Switch",
+      "description": "Turns a setting on or off right away.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/switch.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:component",
+      "title": "Toggle group",
+      "description": "One contained group for switching between a few options.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tray-fade.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/toggle-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/toggle-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-group",
+      "type": "registry:component",
+      "title": "Checkbox group",
+      "description": "Related checkboxes, with one that stands for all and groups inside groups.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/checkbox.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/checkbox-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/checkbox-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:component",
+      "title": "Combobox",
+      "description": "Type to find one choice in a long list, load it from a server, or add a new one.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/focus-field.json",
+        "https://elegance.dev/r/joined.json",
+        "https://elegance.dev/r/spinner.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/combobox.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/combobox.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multi-select",
+      "type": "registry:component",
+      "title": "Multi select",
+      "description": "Several choices from a searchable list, shown as tokens you can remove.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/combobox.json",
+        "https://elegance.dev/r/focus-field.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/multi-select.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/multi-select.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:component",
+      "title": "Slider",
+      "description": "Picks a number or a range by dragging or with the arrow keys.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/slider.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "radio-cards",
+      "type": "registry:component",
+      "title": "Radio cards",
+      "description": "Larger choices with a title, a note and a price, joined in one frame.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/checkbox.json",
+        "https://elegance.dev/r/radio-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/radio-cards.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/radio-cards.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chip-group",
+      "type": "registry:component",
+      "title": "Chip group",
+      "description": "Short filters to pick one or several, and chips that can be removed.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/chip-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/chip-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rating",
+      "type": "registry:component",
+      "title": "Rating",
+      "description": "Gives a rating with stars or half stars, and shows an average.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/rating.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/rating.tsx"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:component",
+      "title": "Table",
+      "description": "Rows and columns that scroll sideways when they do not fit, with headers that sort.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/table.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "table-sort",
+      "type": "registry:lib",
+      "title": "Table sorting",
+      "description": "Headers that sort a table, starting each column in the order that suits its values.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/table.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/table-sort.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/table-sort.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:component",
+      "title": "Calendar",
+      "description": "Picks one day, several days or a range, with prices, dots and days that are not free.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/calendar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/calendar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:component",
+      "title": "Date picker",
+      "description": "A field for one date, typed in words or numbers or picked from a calendar.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/calendar.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/panel-field.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/date-picker.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/date-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-field",
+      "type": "registry:component",
+      "title": "Date field",
+      "description": "A date, with or without a time, typed part by part in the order of the locale.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/panel-field.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/date-field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/date-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "time-picker",
+      "type": "registry:component",
+      "title": "Time picker",
+      "description": "A time of day, typed or picked from a list, in 12 or 24 hours.",
+      "dependencies": [
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/combobox.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/time-picker.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/time-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "relative-time",
+      "type": "registry:component",
+      "title": "Relative time",
+      "description": "How long ago something was, kept up to date, with the exact time on hover.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/relative-time.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/relative-time.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dates",
+      "type": "registry:lib",
+      "title": "Dates",
+      "description": "Counts, formats and reads calendar days and times without time zone shifts.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/dates.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/dates.ts"
+        }
+      ]
+    },
+    {
+      "name": "panel-field",
+      "type": "registry:lib",
+      "title": "Panel field",
+      "description": "A field to type in, with a panel to pick from in the same outline.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/calendar.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/joined.json",
+        "https://elegance.dev/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/panel-field.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/panel-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:component",
+      "title": "Card",
+      "description": "A frame for one subject, with joined actions or joined cells.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/card.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:component",
+      "title": "Avatar",
+      "description": "A picture of a person, or their initials.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/avatar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:component",
+      "title": "Badge",
+      "description": "A small label for a status, a type or a count.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/badge.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:component",
+      "title": "Separator",
+      "description": "A thin line, with or without a word in the middle.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/separator.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/separator.tsx"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:component",
+      "title": "Key",
+      "description": "Shows keyboard keys and shortcuts.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/kbd.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/kbd.tsx"
+        }
+      ]
+    },
+    {
+      "name": "avatar-group",
+      "type": "registry:component",
+      "title": "Avatar group",
+      "description": "Several people in one row, with the rest folded into a list.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/avatar.json",
+        "https://elegance.dev/r/item.json",
+        "https://elegance.dev/r/popover.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/avatar-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/avatar-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "count-badge",
+      "type": "registry:component",
+      "title": "Count badge",
+      "description": "A number or a dot on the corner of an icon or avatar.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/count-badge.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/count-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "type": "registry:component",
+      "title": "Item",
+      "description": "A row with a picture, a title, a note and actions, alone or joined in a list.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/item.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/item.tsx"
+        }
+      ]
+    },
+    {
+      "name": "description-list",
+      "type": "registry:component",
+      "title": "Description list",
+      "description": "Names and values in rows, columns, joined cells or a summary with a total.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/description-list.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/description-list.tsx"
+        }
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:component",
+      "title": "Aspect ratio",
+      "description": "Keeps the shape of a picture or video while its width changes.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/aspect-ratio.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "type": "registry:component",
+      "title": "Image",
+      "description": "A picture with reserved space, a fallback, a caption and a credit.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/image.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/image.tsx"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "type": "registry:component",
+      "title": "Quote",
+      "description": "A quotation with its source: in running text, framed, or pulled out of an article.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/quote.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/quote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "truncate",
+      "type": "registry:component",
+      "title": "Truncate",
+      "description": "Cuts long text at the end or in the middle and shows all of it on hover.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/truncate.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/truncate.tsx"
+        }
+      ]
+    },
+    {
+      "name": "highlight",
+      "type": "registry:component",
+      "title": "Highlight",
+      "description": "Marks matching words in a text, ignoring case and accents.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/highlight.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/highlight.tsx"
+        }
+      ]
+    },
+    {
+      "name": "expandable-text",
+      "type": "registry:component",
+      "title": "Expandable text",
+      "description": "The first lines of a longer text, with a button to read the rest.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/expandable-text.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/expandable-text.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shimmer-text",
+      "type": "registry:component",
+      "title": "Shimmer text",
+      "description": "A quiet light over a short text while something runs.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/shimmer-text.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/shimmer-text.tsx"
+        }
+      ]
+    },
+    {
+      "name": "translation",
+      "type": "registry:component",
+      "title": "Translation",
+      "description": "Shows all built-in texts in another language, from one list.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/translation.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/translation.tsx"
+        }
+      ]
+    },
+    {
+      "name": "code-block",
+      "type": "registry:component",
+      "title": "Code block",
+      "description": "Code with copy, line numbers, marked lines, a file name and simple coloring.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/code-highlight.json",
+        "https://elegance.dev/r/copy-button.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/code-block.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/code-block.tsx"
+        }
+      ]
+    },
+    {
+      "name": "prose",
+      "type": "registry:component",
+      "title": "Prose",
+      "description": "Styles for long text with headings, lists, tables, quotes, figures and code.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/prose.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/prose.tsx"
+        }
+      ]
+    },
+    {
+      "name": "code-highlight",
+      "type": "registry:lib",
+      "title": "Code highlight",
+      "description": "Splits code into colored pieces for common languages.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/code-highlight.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/code-highlight.tsx"
+        }
+      ]
+    },
+    {
+      "name": "key-names",
+      "type": "registry:lib",
+      "title": "Key names",
+      "description": "Writes shortcuts the way each operating system does.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/key-names.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/key-names.tsx"
+        }
+      ]
+    },
+    {
+      "name": "words",
+      "type": "registry:lib",
+      "title": "Words",
+      "description": "Writes values into the texts of a component.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/words.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/words.ts"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:component",
+      "title": "Spinner",
+      "description": "Shows that something is loading.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/spinner.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:component",
+      "title": "Alert",
+      "description": "A message in the page that informs, confirms, warns or reports a problem.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/alert.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:component",
+      "title": "Toast",
+      "description": "Short results in the corner, with an undo and running tasks.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/alert.json",
+        "https://elegance.dev/r/spinner.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/toast.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/toast.tsx"
+        }
+      ]
+    },
+    {
+      "name": "banner",
+      "type": "registry:component",
+      "title": "Banner",
+      "description": "A line across the top for an announcement, a problem or planned work.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/alert.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/banner.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/banner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:component",
+      "title": "Progress",
+      "description": "How far a task is, as a line, for known and unknown totals.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/progress.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/progress.tsx"
+        }
+      ]
+    },
+    {
+      "name": "progress-circle",
+      "type": "registry:component",
+      "title": "Progress circle",
+      "description": "How far a task is, as a ring, for known and unknown totals.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/progress.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/progress-circle.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/progress-circle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "meter",
+      "type": "registry:component",
+      "title": "Meter",
+      "description": "How much of a limit is used, with levels that change its color and say why.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/alert.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/meter.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/meter.tsx"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:component",
+      "title": "Skeleton",
+      "description": "Shapes that hold the place of text, pictures and table rows while they load.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/table.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/skeleton.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "type": "registry:component",
+      "title": "Empty",
+      "description": "Says what is missing and what to do next: nothing yet, nothing found, no access.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/empty.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/empty.tsx"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:component",
+      "title": "Input",
+      "description": "A single line of text, in two sizes.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/input.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/input.tsx"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:component",
+      "title": "Textarea",
+      "description": "Several lines of text that can grow with the content.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/textarea.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/textarea.tsx"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:component",
+      "title": "Label",
+      "description": "Names a control outside a field.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/label.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/label.tsx"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:component",
+      "title": "Field",
+      "description": "Connects a label, a control, a hint and an error.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "input-group",
+      "type": "registry:component",
+      "title": "Input group",
+      "description": "An input with icons, text or buttons inside the same outline.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/focus-field.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/input-group.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/input-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "number-field",
+      "type": "registry:component",
+      "title": "Number field",
+      "description": "A number with joined minus and plus, units, and a label that can be dragged.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/number-field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/number-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "password-field",
+      "type": "registry:component",
+      "title": "Password field",
+      "description": "Shows and hides a password, and can name what a new one still needs.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/password-field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/password-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "search-field",
+      "type": "registry:component",
+      "title": "Search field",
+      "description": "Search with a clear button and a shortcut, or one that grows from an icon.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/input-group.json",
+        "https://elegance.dev/r/kbd.json",
+        "https://elegance.dev/r/spinner.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/search-field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/search-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "otp-field",
+      "type": "registry:component",
+      "title": "One-time code field",
+      "description": "A short code in joined boxes that accepts typing, pasting and autofill.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/otp-field.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/otp-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "form",
+      "type": "registry:component",
+      "title": "Form",
+      "description": "Checks its fields, lists every problem at the top, and shows sending and done.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/form.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/form.tsx"
+        }
+      ]
+    },
+    {
+      "name": "new-id",
+      "type": "registry:lib",
+      "title": "New id",
+      "description": "Makes an id for a new entry, also on pages without https.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/new-id.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/new-id.ts"
+        }
+      ]
+    },
+    {
+      "name": "file-upload",
+      "type": "registry:component",
+      "title": "File upload",
+      "description": "Drop or choose files, with limits stated first, progress, retry and remove.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/new-id.json",
+        "https://elegance.dev/r/spinner.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/file-upload.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/file-upload.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:component",
+      "title": "Carousel",
+      "description": "Slides with buttons, arrow keys, swipe and a position, one or several in view.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/carousel.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "attachment",
+      "type": "registry:component",
+      "title": "Attachment",
+      "description": "A file with its type, size, state, preview and actions, as a row or a tile.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/file-upload.json",
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/item.json",
+        "https://elegance.dev/r/progress.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/truncate.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/attachment.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:component",
+      "title": "Tabs",
+      "description": "Switches between views in one place, across or down.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/tray-fade.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/tabs.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/tabs.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tray-fade",
+      "type": "registry:lib",
+      "title": "Tray fade",
+      "description": "Fades the ends of a scrolling tray in browsers that need help with it.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/tray-fade.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/tray-fade.ts"
+        }
+      ]
+    },
+    {
+      "name": "hover-press",
+      "type": "registry:lib",
+      "title": "Hover press",
+      "description": "Keeps a panel that opened on hover open when its trigger is clicked.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/hover-press.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/hover-press.ts"
+        }
+      ]
+    },
+    {
+      "name": "structured-data",
+      "type": "registry:lib",
+      "title": "Structured data",
+      "description": "Tells search engines what a page is about, in the words of schema.org.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/structured-data.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/structured-data.tsx"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:component",
+      "title": "Accordion",
+      "description": "Sections that open in place, one at a time or several, inside one frame.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/accordion.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:component",
+      "title": "Collapsible",
+      "description": "One part that opens and closes in place.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/collapsible.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/collapsible.tsx"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:component",
+      "title": "Breadcrumb",
+      "description": "The path to the current page. Levels that do not fit move into a menu.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/menu.json",
+        "https://elegance.dev/r/structured-data.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/breadcrumb.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:component",
+      "title": "Pagination",
+      "description": "Page numbers with a field for going to any page, a compact form, rows on a page, and a button that loads more.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/dates.json",
+        "https://elegance.dev/r/select.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/pagination.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:component",
+      "title": "Scroll area",
+      "description": "A part that scrolls with a thin bar and soft edges where there is more.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/scroll-area.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/scroll-area.tsx"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:component",
+      "title": "Resizable",
+      "description": "Panes with an edge to drag or move with the arrow keys. A pane can close.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/resizable.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/resizable.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stepper",
+      "type": "registry:component",
+      "title": "Stepper",
+      "description": "The steps of one task, across or down: done, current, upcoming or with an error.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/stepper.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/stepper.tsx"
+        }
+      ]
+    },
+    {
+      "name": "skip-link",
+      "type": "registry:component",
+      "title": "Skip link",
+      "description": "The first stop of the Tab key. It jumps past the header to the content.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/skip-link.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/skip-link.tsx"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:component",
+      "title": "Navigation menu",
+      "description": "Site menus whose panels hold links, pictures and columns. Opens on hover or by a click.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/hover-press.json",
+        "https://elegance.dev/r/joined.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/navigation-menu.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/navigation-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:component",
+      "title": "Sidebar",
+      "description": "The main menu beside an app, with groups and nested rows. It folds to icons, or a drawer on phones.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/collapsible.json",
+        "https://elegance.dev/r/drawer.json",
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/popover.json",
+        "https://elegance.dev/r/tooltip.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/sidebar.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/sidebar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:component",
+      "title": "Dialog",
+      "description": "A window over the page. Long content scrolls and the actions stay in view.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/dialog.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:component",
+      "title": "Popover",
+      "description": "A small panel that grows out of the button that opened it.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/hover-press.json",
+        "https://elegance.dev/r/joined.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/popover.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/popover.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:component",
+      "title": "Tooltip",
+      "description": "Names a control on hover and keyboard focus.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/tooltip.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/tooltip.tsx"
+        }
+      ]
+    },
+    {
+      "name": "menu-copy-item",
+      "type": "registry:lib",
+      "title": "Menu copy item",
+      "description": "A row of a menu that copies a text and shows the result.",
+      "dependencies": [
+        "@phosphor-icons/react"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/copy-button.json",
+        "https://elegance.dev/r/menu.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/menu-copy-item.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/menu-copy-item.tsx"
+        }
+      ]
+    },
+    {
+      "name": "focus-field",
+      "type": "registry:lib",
+      "title": "Focus field",
+      "description": "Focuses an input when someone clicks a label or an empty place inside its outline.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/focus-field.ts",
+          "type": "registry:lib",
+          "target": "components/elegance/focus-field.ts"
+        }
+      ]
+    },
+    {
+      "name": "joined",
+      "type": "registry:lib",
+      "title": "Joined panels",
+      "description": "Positions a panel so that it shares one outline with its trigger.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/joined.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/joined.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pending-action",
+      "type": "registry:lib",
+      "title": "Pending action",
+      "description": "Keeps a dialog or popover open while its action runs, and shows when it fails.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/spinner.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/pending-action.tsx",
+          "type": "registry:lib",
+          "target": "components/elegance/pending-action.tsx"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:component",
+      "title": "Alert dialog",
+      "description": "Asks before something that matters. A press outside does not close it.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/dialog.json",
+        "https://elegance.dev/r/pending-action.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/alert-dialog.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/alert-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:component",
+      "title": "Drawer",
+      "description": "A panel from any edge of the screen. Swipe to close, snap points and nesting.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/button.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/drawer.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:component",
+      "title": "Hover card",
+      "description": "A preview of a person, link or record on hover and focus.",
+      "dependencies": [
+        "@base-ui/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/core/hover-card.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/hover-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:component",
+      "title": "Command",
+      "description": "Search and run anything, with groups, shortcuts and nested lists.",
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/dialog.json",
+        "https://elegance.dev/r/focus-field.json",
+        "https://elegance.dev/r/icon-button.json",
+        "https://elegance.dev/r/kbd.json",
+        "https://elegance.dev/r/key-names.json",
+        "https://elegance.dev/r/translation.json",
+        "https://elegance.dev/r/words.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/command.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/command.tsx"
+        }
+      ]
+    },
+    {
+      "name": "info-tip",
+      "type": "registry:component",
+      "title": "Info tip",
+      "description": "A small button that explains a term next to it.",
+      "dependencies": [
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/info-tip.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/info-tip.tsx"
+        }
+      ]
+    },
+    {
+      "name": "confirm-popover",
+      "type": "registry:component",
+      "title": "Confirm popover",
+      "description": "A short question that grows out of the button that caused it.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/pending-action.json",
+        "https://elegance.dev/r/popover.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/confirm-popover.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/confirm-popover.tsx"
+        }
+      ]
+    },
+    {
+      "name": "loading-overlay",
+      "type": "registry:component",
+      "title": "Loading overlay",
+      "description": "Covers one panel or the whole page while it works, with an optional cancel.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://elegance.dev/r/action-bar.json",
+        "https://elegance.dev/r/dialog.json",
+        "https://elegance.dev/r/spinner.json",
+        "https://elegance.dev/r/translation.json"
+      ],
+      "files": [
+        {
+          "path": "registry/core/loading-overlay.tsx",
+          "type": "registry:component",
+          "target": "components/elegance/loading-overlay.tsx"
+        }
+      ]
+    }
+  ]
+}

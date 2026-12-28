@@ -1,0 +1,87 @@
+{
+  "ink": {
+    "label": "Ink",
+    "light": {},
+    "dark": {}
+  },
+  "moss": {
+    "label": "Moss",
+    "light": {
+      "tint": "135",
+      "primary": "#3d5530",
+      "primary-foreground": "#ffffff",
+      "ring": "#3d5530",
+      "link": "#3d5530",
+      "tooltip": "#384f2b",
+      "tooltip-foreground": "#ffffff"
+    },
+    "dark": {
+      "primary": "#b4d39d",
+      "primary-foreground": "#071101",
+      "ring": "#b4d39d",
+      "link": "#b4d39d",
+      "tooltip": "#d6eec5",
+      "tooltip-foreground": "#122600"
+    }
+  },
+  "cobalt": {
+    "label": "Cobalt",
+    "light": {
+      "tint": "260",
+      "primary": "#2b4c8c",
+      "primary-foreground": "#ffffff",
+      "ring": "#2b4c8c",
+      "link": "#2b4c8c",
+      "tooltip": "#264787",
+      "tooltip-foreground": "#ffffff"
+    },
+    "dark": {
+      "primary": "#a9c4f2",
+      "primary-foreground": "#040d1e",
+      "ring": "#a9c4f2",
+      "link": "#a9c4f2",
+      "tooltip": "#cee6ff",
+      "tooltip-foreground": "#0a1e40"
+    }
+  },
+  "plum": {
+    "label": "Plum",
+    "light": {
+      "tint": "345",
+      "primary": "#6a2f4f",
+      "primary-foreground": "#ffffff",
+      "ring": "#6a2f4f",
+      "link": "#6a2f4f",
+      "tooltip": "#713656",
+      "tooltip-foreground": "#ffffff"
+    },
+    "dark": {
+      "primary": "#e6b5cc",
+      "primary-foreground": "#190610",
+      "ring": "#e6b5cc",
+      "link": "#e6b5cc",
+      "tooltip": "#ffd5eb",
+      "tooltip-foreground": "#341024"
+    }
+  },
+  "rust": {
+    "label": "Rust",
+    "light": {
+      "tint": "45",
+      "primary": "#8a3f22",
+      "primary-foreground": "#ffffff",
+      "ring": "#8a3f22",
+      "link": "#8a3f22",
+      "tooltip": "#7d3316",
+      "tooltip-foreground": "#ffffff"
+    },
+    "dark": {
+      "primary": "#efb79f",
+      "primary-foreground": "#1b0701",
+      "ring": "#efb79f",
+      "link": "#efb79f",
+      "tooltip": "#ffd9c5",
+      "tooltip-foreground": "#391100"
+    }
+  }
+}

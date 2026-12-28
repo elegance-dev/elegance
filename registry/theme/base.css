@@ -1,0 +1,725 @@
+@layer base {
+  /* A width of 1px in whole dots of the screen, at every display scale. For lines that are not borders,
+     `h-(--dot)`, and for whatever lies over a border, `-inset-(--dot)`. */
+  :root {
+    --dot: 1px;
+    @media (resolution < 0.55dppx) {
+      --dot: 2px;
+    }
+    @media (0.55dppx <= resolution < 0.7dppx) {
+      --dot: 1.4925px;
+    }
+    @media (0.7dppx <= resolution < 0.78dppx) {
+      --dot: 1.3333px;
+    }
+    @media (0.78dppx <= resolution < 0.85dppx) {
+      --dot: 1.25px;
+    }
+    @media (0.85dppx <= resolution < 0.95dppx) {
+      --dot: 1.1111px;
+    }
+    @media (1.05dppx <= resolution < 1.15dppx) {
+      --dot: 0.9091px;
+    }
+    @media (1.15dppx <= resolution < 1.225dppx) {
+      --dot: 0.8333px;
+    }
+    @media (1.225dppx <= resolution < 1.3dppx) {
+      --dot: 0.8px;
+    }
+    @media (1.3dppx <= resolution < 1.42dppx) {
+      --dot: 0.7407px;
+    }
+    @media (1.42dppx <= resolution < 1.6dppx) {
+      --dot: 0.6667px;
+    }
+    @media (1.6dppx <= resolution < 1.7dppx) {
+      --dot: 0.6061px;
+    }
+    @media (1.7dppx <= resolution < 1.8dppx) {
+      --dot: 0.5714px;
+    }
+    @media (1.8dppx <= resolution < 2dppx) {
+      --dot: 0.5333px;
+    }
+    @media (2.1dppx <= resolution < 2.22dppx) {
+      --dot: 0.9143px;
+    }
+    @media (2.22dppx <= resolution < 2.4dppx) {
+      --dot: 0.8889px;
+    }
+    @media (2.4dppx <= resolution < 2.6dppx) {
+      --dot: 0.8px;
+    }
+    @media (2.6dppx <= resolution < 2.7dppx) {
+      --dot: 0.7619px;
+    }
+    @media (2.7dppx <= resolution < 3dppx) {
+      --dot: 0.7273px;
+    }
+  }
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.45;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* The tone of a row under the pointer, or of the current one, is a step away from the surface it lies on. */
+  body,
+  .bg-background {
+    --surface-tone: var(--background);
+  }
+  .bg-card {
+    --surface-tone: var(--card);
+  }
+  .bg-popover,
+  .panel,
+  .panel-around,
+  .panel-step {
+    --surface-tone: var(--popover);
+  }
+  .bg-muted {
+    --surface-tone: var(--muted);
+  }
+  .bg-tray,
+  .tray {
+    --surface-tone: var(--tray);
+  }
+  .bg-bubble {
+    --surface-tone: var(--bubble);
+  }
+  body,
+  .bg-background,
+  .bg-card,
+  .bg-popover,
+  .panel,
+  .panel-around,
+  .panel-step,
+  .bg-muted,
+  .bg-tray,
+  .bg-bubble,
+  .tray {
+    --accent: color-mix(in oklab, var(--accent-ink) var(--accent-step), var(--surface-tone));
+    --accent-press: color-mix(in oklab, var(--foreground) 4%, var(--accent));
+  }
+  body,
+  .bg-background,
+  .bg-card,
+  .bg-popover,
+  .panel,
+  .panel-around,
+  .panel-step,
+  .bg-muted {
+    --tray: color-mix(in oklab, var(--tray-ink) var(--tray-step), var(--surface-tone));
+  }
+  /* The tone of the reader's own messages: light on white, and darker on a surface that is gray itself. */
+  body,
+  .bg-background,
+  .bg-muted {
+    --bubble: var(--tray);
+  }
+  .bg-card,
+  .bg-popover,
+  .panel,
+  .panel-around,
+  .panel-step {
+    --bubble: color-mix(in oklab, var(--tray-ink) var(--bubble-step), var(--surface-tone));
+  }
+  /* Where the system replaces all colors, what is chosen shows by the color of its border. */
+  @media (forced-colors: active) {
+    :is([aria-current]:not([aria-current="false"]), [aria-selected="true"], [data-selected], [data-current]) {
+      border-color: Highlight !important;
+    }
+  }
+  /* Nothing that comes after or before something visible touches the upper or the lower corners of its frame. */
+  :is(.frame, .frame-lg) :not(.sr-only, [hidden], .absolute, [role="status"]:empty) ~ * {
+    --frame-top: 0px;
+  }
+  :is(.frame, .frame-lg) :has(~ :not(.sr-only, [hidden], .absolute, [role="status"]:empty)) {
+    --frame-bottom: 0px;
+  }
+  /* A frame inside an open panel has round corners of its own. */
+  .frame,
+  .frame-lg {
+    --top-left: initial;
+    --top-right: initial;
+    --bottom-left: initial;
+    --bottom-right: initial;
+  }
+  /* How far the focus ring of a cell reaches over the lines at its sides. In an area that scrolls it has to stay inside. */
+  .frame,
+  .rounded-lg,
+  .rounded-xl {
+    --seam-x: calc(var(--dot) * -1);
+  }
+  [class*="overflow-y-auto"] {
+    --seam-x: 0px;
+  }
+}
+
+/* Focus ring for a control that stands alone. */
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* The line under a link or a button in a sentence. It is quiet until the pointer is on it. */
+@utility link-line {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in oklab, currentColor 50%, transparent);
+  text-underline-offset: 3px;
+  @media (hover: hover) {
+    &:hover,
+    :is(a, button):hover > & {
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+/* Focus ring drawn over the control's own border. */
+@utility focus-edge {
+  &:focus-visible {
+    z-index: 2;
+    outline: 2px solid var(--ring);
+    outline-offset: -2px;
+  }
+}
+
+/* The same ring on a container while a control inside it has keyboard focus. It lies over what is in the container,
+   which needs a position. */
+@utility focus-edge-within {
+  &:where(:has(:focus-visible)) {
+    z-index: 2;
+    &::after {
+      content: "";
+      position: absolute;
+      inset: calc(var(--dot) * -1) var(--seam-x, calc(var(--dot) * -1));
+      z-index: 3;
+      border: 2px solid var(--ring);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+  }
+  & :focus-visible {
+    outline: none;
+  }
+}
+
+/* The same for a frame with a field and buttons, only while the field has the focus. */
+@utility focus-frame {
+  &:where(:not([data-popup-open]):has(:is(input, textarea):focus-visible)) {
+    z-index: 2;
+    &::after {
+      content: "";
+      position: absolute;
+      inset: calc(var(--dot) * -1) var(--seam-x, calc(var(--dot) * -1));
+      z-index: 3;
+      border: 2px solid var(--ring);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+  }
+}
+
+/* Focus ring for a cell without a border of its own. It covers the frame around the cell.
+   The cell needs a position, and `after:rounded-*` where it meets a corner of the frame. */
+@utility focus-seam {
+  &::after {
+    position: absolute;
+  }
+  &:focus-visible {
+    z-index: 2;
+    outline: 2px solid transparent;
+    outline-offset: -1px;
+  }
+  &:focus-visible::after {
+    content: "";
+    inset: calc(var(--dot) * -1) var(--seam-x, calc(var(--dot) * -1));
+    border: 2px solid var(--ring);
+    pointer-events: none;
+  }
+}
+
+/* A straight line with round ends beside a quote. `--side-line` changes its color. */
+@utility side-line {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    border-inline-start: 2px solid var(--side-line, var(--input));
+    border-radius: 1px;
+    pointer-events: none;
+  }
+}
+
+/* One contained group of choices, with the current choice as a tile inside. */
+@utility tray {
+  display: flex;
+  gap: 2px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 3px;
+  border-radius: var(--radius);
+  background-color: var(--tray);
+}
+
+/* For a tray that scrolls sideways. Its labels fade towards an end while there is more to see behind it. A tray that
+   becomes a grid at some width needs `[--tray-fade:none]` there. `useTrayFade` sets `--tray-start` and `--tray-end` in
+   browsers without scroll-driven animations. */
+@utility tray-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  &:not([data-orientation="vertical"], .grid)::before,
+  &:not([data-orientation="vertical"], .grid)::after {
+    content: var(--tray-fade, "");
+    position: sticky;
+    z-index: 1;
+    flex: none;
+    width: 3rem;
+    margin-block: -3px;
+    opacity: var(--tray-start, 0);
+    pointer-events: none;
+  }
+  &:not([data-orientation="vertical"], .grid)::before {
+    inset-inline-start: -3px;
+    margin-inline: -3px calc(-3rem + 1px);
+    background-image: linear-gradient(to right, var(--tray) 0.25rem, transparent);
+  }
+  &:not([data-orientation="vertical"], .grid)::after {
+    inset-inline-end: -3px;
+    margin-inline: calc(-3rem + 1px) -3px;
+    opacity: var(--tray-end, 0);
+    background-image: linear-gradient(to left, var(--tray) 0.25rem, transparent);
+  }
+  &:dir(rtl)::before {
+    background-image: linear-gradient(to left, var(--tray) 0.25rem, transparent);
+  }
+  &:dir(rtl)::after {
+    background-image: linear-gradient(to right, var(--tray) 0.25rem, transparent);
+  }
+  @supports (animation-timeline: scroll()) {
+    &:not([data-orientation="vertical"], .grid)::before,
+    &:not([data-orientation="vertical"], .grid)::after {
+      /* The shorthand would be joined with the timeline when the styles are minified, which browsers do not read. */
+      animation-name: tray-start;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: scroll(nearest inline);
+    }
+    &:not([data-orientation="vertical"], .grid)::after {
+      animation-name: tray-end;
+    }
+  }
+}
+
+/* For a table cell whose content is as high as the row. A height in the cell is what `h-full` inside it counts from. */
+@utility cell-full {
+  height: 1px;
+  @supports (-moz-appearance: none) {
+    height: 100%;
+  }
+}
+
+@utility tile {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4375rem;
+  border-radius: calc(var(--radius) - 3px);
+  color: var(--muted-foreground);
+  font-weight: 550;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 0.14s,
+    color 0.14s;
+  &:hover {
+    color: var(--foreground);
+    background-color: color-mix(in oklab, var(--tile) 55%, transparent);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: -2px;
+  }
+  &:is([data-active], [data-pressed], [data-checked], [aria-current]) {
+    background-color: var(--tile);
+    color: var(--foreground);
+    @media (forced-colors: active) {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+  }
+  &:is([data-disabled], :disabled) {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+/* A row in a list or menu. */
+@utility option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5625rem;
+  width: 100%;
+  min-height: 2.25rem;
+  padding-inline: 0.5625rem;
+  border-radius: calc(var(--radius) - 3px);
+  text-align: start;
+  cursor: pointer;
+  user-select: none;
+  outline: none;
+  &:is([data-highlighted], [data-popup-open]) {
+    background-color: var(--accent);
+  }
+  &[data-disabled] {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  & > svg {
+    flex: none;
+    color: var(--muted-foreground);
+  }
+}
+
+/*
+ * For the root of a rounded-xl frame, and frame-lg for a rounded-lg one. Tells the lists in it which of their corners
+ * are corners of the frame: --frame-top holds for what comes first in it, --frame-bottom for what comes last.
+ */
+@utility frame {
+  --frame-top: calc(var(--radius) + 3px);
+  --frame-bottom: calc(var(--radius) + 3px);
+  &:is(.rounded-none, .rounded-t-none) {
+    --frame-top: 0px;
+  }
+  &:is(.rounded-none, .rounded-b-none) {
+    --frame-bottom: 0px;
+  }
+}
+
+@utility frame-lg {
+  --frame-top: calc(var(--radius) - 1px);
+  --frame-bottom: calc(var(--radius) - 1px);
+  &:is(.rounded-none, .rounded-t-none) {
+    --frame-top: 0px;
+  }
+  &:is(.rounded-none, .rounded-b-none) {
+    --frame-bottom: 0px;
+  }
+}
+
+/* A floating surface that is not joined to a trigger. */
+@utility panel {
+  border: 1px solid var(--open);
+  border-radius: var(--radius);
+  background-color: var(--popover);
+  color: var(--popover-foreground);
+  box-shadow: var(--shadow-panel);
+  outline: none;
+  &[data-closed] {
+    visibility: hidden;
+  }
+}
+
+/* A popup as wide as its anchor, with one outline around both. It holds a single child, the body.
+   The area over the anchor is see-through, and --collar covers the anchor's inner corners. */
+@utility panel-around {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: var(--anchor-width);
+  border: 1px solid var(--open);
+  border-radius: var(--radius);
+  color: var(--popover-foreground);
+  box-shadow: var(--shadow-panel);
+  outline: none;
+  pointer-events: none;
+  transition: box-shadow 0.13s ease-out;
+  &[data-starting-style] {
+    box-shadow: none;
+  }
+  &[data-closed] {
+    visibility: hidden;
+  }
+  &::before {
+    content: "";
+    flex: none;
+    height: calc(var(--anchor-height) - 2px - var(--collar, var(--radius)));
+  }
+  & > * {
+    border-top: 1px solid var(--divider);
+    border-radius: 0 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px);
+    background-color: var(--popover);
+    pointer-events: auto;
+  }
+  &::after {
+    content: "";
+    order: -1;
+    position: absolute;
+    top: calc(var(--anchor-height) - 2px - var(--collar, var(--radius)));
+    inset-inline: 0;
+    height: var(--collar, var(--radius));
+    background:
+      linear-gradient(var(--popover) 0 0) bottom / 100% 2px no-repeat,
+      linear-gradient(var(--popover) 0 0) left / var(--radius) 100% no-repeat,
+      linear-gradient(var(--popover) 0 0) right / var(--radius) 100% no-repeat;
+  }
+  & > :first-child {
+    margin-top: var(--collar, var(--radius));
+  }
+  &[data-side="top"] {
+    flex-direction: column-reverse;
+    &::after {
+      top: auto;
+      bottom: calc(var(--anchor-height) - 2px - var(--collar, var(--radius)));
+      background-position: top, left, right;
+    }
+    & > * {
+      --bar-start: 0px;
+      --bar-end: 0px;
+      border-top: 0;
+      border-bottom: 1px solid var(--divider);
+      border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+    }
+    & > :first-child {
+      margin-top: 0;
+      margin-bottom: var(--collar, var(--radius));
+    }
+  }
+}
+
+/*
+ * A popup wider than its anchor, with one outline around both. It lies over the anchor and holds a `panel-joint`,
+ * which draws the anchor's part, and the body. `data-joint` tells where along the edge the anchor is, or that both are
+ * equally wide.
+ * --line is the width of the lines around an anchor that is a cell of a frame. The outline then covers them.
+ * --dot is the width in which the screen draws a line of 1px. Both parts of the outline overlap by it.
+ */
+@utility panel-step {
+  --joint-width: calc(var(--anchor-width) + 2 * var(--line, 0px));
+  --joint-height: calc(var(--anchor-height) + 2 * var(--line, 0px));
+  --panel-room: calc(var(--available-height) - var(--anchor-height));
+  position: relative;
+  min-width: var(--joint-width);
+  max-width: var(--available-width);
+  padding-top: calc(var(--joint-height) - var(--dot, 1px));
+  color: var(--popover-foreground);
+  outline: none;
+  pointer-events: none;
+  &[data-closed] {
+    visibility: hidden;
+  }
+  & > :not(.panel-joint) {
+    border: 1px solid var(--open);
+    border-radius: var(--radius);
+    background-color: var(--popover);
+    box-shadow: var(--shadow-panel);
+    pointer-events: auto;
+    transition: box-shadow 0.13s ease-out;
+  }
+  &[data-starting-style] > :not(.panel-joint) {
+    box-shadow: none;
+  }
+  &[data-joint="left"] {
+    & > .panel-joint {
+      left: 0 !important;
+    }
+    & > :not(.panel-joint) {
+      --top-left: 0px;
+      border-top-left-radius: 0;
+    }
+  }
+  &[data-joint="right"] {
+    & > .panel-joint {
+      right: 0;
+      left: auto !important;
+    }
+    & > :not(.panel-joint) {
+      --top-right: 0px;
+      border-top-right-radius: 0;
+    }
+  }
+  &[data-joint="full"] {
+    & > .panel-joint {
+      left: 0 !important;
+      background-size:
+        0,
+        var(--joint-corner) var(--joint-corner),
+        var(--joint-corner) var(--joint-corner);
+      &::after {
+        content: none;
+      }
+    }
+    & > :not(.panel-joint) {
+      --top-left: 0px;
+      --top-right: 0px;
+      border-top-color: var(--divider);
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+    }
+  }
+  &[data-side="top"] {
+    padding-block: 0 calc(var(--joint-height) - var(--dot, 1px));
+    & > :not(.panel-joint) {
+      --top-left: initial;
+      --top-right: initial;
+      border-radius: var(--radius);
+      box-shadow: none;
+    }
+    &[data-joint="left"] > :not(.panel-joint) {
+      --bar-start: 0px;
+      --bottom-left: 0px;
+      border-bottom-left-radius: 0;
+      &:dir(rtl) {
+        --bar-start: initial;
+        --bar-end: 0px;
+      }
+    }
+    &[data-joint="right"] > :not(.panel-joint) {
+      --bar-end: 0px;
+      --bottom-right: 0px;
+      border-bottom-right-radius: 0;
+      &:dir(rtl) {
+        --bar-end: initial;
+        --bar-start: 0px;
+      }
+    }
+    &[data-joint="full"] > :not(.panel-joint) {
+      border-top-color: var(--open);
+      --bar-start: 0px;
+      --bar-end: 0px;
+      --bottom-left: 0px;
+      --bottom-right: 0px;
+      border-bottom-color: var(--divider);
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+  }
+}
+
+/*
+ * Its background covers the body's own line and fills the outside of the anchor's two rounded corners at the body.
+ * A text or a picture inside the anchor stays uncovered. --joint-corner is the radius of those corners.
+ */
+@utility panel-joint {
+  --joint-corner: var(--radius);
+  z-index: 1;
+  top: 0;
+  width: var(--joint-width);
+  height: var(--joint-height);
+  border: 1px solid var(--open);
+  border-bottom: 0;
+  border-radius: var(--joint-radius, var(--radius));
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  background:
+    linear-gradient(var(--popover) 0 0) bottom / 100% 2px no-repeat border-box,
+    radial-gradient(
+        circle at 100% 0,
+        transparent calc(var(--joint-corner) - 2px),
+        var(--popover) calc(var(--joint-corner) - 1px)
+      )
+      bottom left / var(--joint-corner) var(--joint-corner) no-repeat border-box,
+    radial-gradient(
+        circle at 0 0,
+        transparent calc(var(--joint-corner) - 2px),
+        var(--popover) calc(var(--joint-corner) - 1px)
+      )
+      bottom right / var(--joint-corner) var(--joint-corner) no-repeat border-box;
+  box-shadow: inset 0 0 0 1px var(--popover);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto max(0px, 1px - 2 * var(--line, 0px)) 0;
+    height: 3px;
+    background-color: var(--popover);
+  }
+  &[data-side="top"] {
+    top: auto !important;
+    bottom: 0;
+    border: 1px solid var(--open);
+    border-top: 0;
+    border-radius: var(--joint-radius, var(--radius));
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    background-image:
+      linear-gradient(var(--popover) 0 0),
+      radial-gradient(
+        circle at 100% 100%,
+        transparent calc(var(--joint-corner) - 2px),
+        var(--popover) calc(var(--joint-corner) - 1px)
+      ),
+      radial-gradient(
+        circle at 0 100%,
+        transparent calc(var(--joint-corner) - 2px),
+        var(--popover) calc(var(--joint-corner) - 1px)
+      );
+    background-position:
+      top,
+      top left,
+      top right;
+    &::after {
+      inset: 0 max(0px, 1px - 2 * var(--line, 0px)) auto;
+    }
+  }
+}
+
+/* An anchor whose outline is drawn by its open panel. */
+[data-joined] {
+  border-color: transparent !important;
+  background-clip: padding-box !important;
+}
+
+/* Thin scrollbars that follow the color scheme. */
+@utility scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--input) transparent;
+}
+
+@utility skeleton {
+  border-radius: 5px;
+  background-color: var(--divider);
+  animation: skeleton 1.8s ease-in-out infinite alternate;
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes tray-start {
+  12%,
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tray-end {
+  from,
+  88% {
+    opacity: 1;
+  }
+}
+
+@keyframes skeleton {
+  to {
+    opacity: 0.5;
+  }
+}
