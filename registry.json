@@ -7,7 +7,7 @@
       "name": "theme",
       "type": "registry:style",
       "title": "Elegance, ink",
-      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "description": "Shared styles for Elegance components, including fonts and colors for light and dark mode.",
       "extends": "none",
       "dependencies": [
         "@fontsource-variable/red-hat-text",
@@ -19,7 +19,7 @@
       "name": "theme-moss",
       "type": "registry:style",
       "title": "Elegance, moss",
-      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "description": "Shared styles for Elegance components, including fonts and colors for light and dark mode.",
       "extends": "none",
       "dependencies": [
         "@fontsource-variable/red-hat-text",
@@ -31,7 +31,7 @@
       "name": "theme-cobalt",
       "type": "registry:style",
       "title": "Elegance, cobalt",
-      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "description": "Shared styles for Elegance components, including fonts and colors for light and dark mode.",
       "extends": "none",
       "dependencies": [
         "@fontsource-variable/red-hat-text",
@@ -43,7 +43,7 @@
       "name": "theme-plum",
       "type": "registry:style",
       "title": "Elegance, plum",
-      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "description": "Shared styles for Elegance components, including fonts and colors for light and dark mode.",
       "extends": "none",
       "dependencies": [
         "@fontsource-variable/red-hat-text",
@@ -55,7 +55,7 @@
       "name": "theme-rust",
       "type": "registry:style",
       "title": "Elegance, rust",
-      "description": "Color, type, shape and motion tokens, and the shared styles every component uses.",
+      "description": "Shared styles for Elegance components, including fonts and colors for light and dark mode.",
       "extends": "none",
       "dependencies": [
         "@fontsource-variable/red-hat-text",
@@ -67,7 +67,7 @@
       "name": "button",
       "type": "registry:component",
       "title": "Button",
-      "description": "Five variants, three sizes, and pending and done states that keep the width.",
+      "description": "Choose a style and size for each action. A spinner or check mark can replace the label without changing the button’s width.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -89,7 +89,7 @@
       "name": "icon-button",
       "type": "registry:component",
       "title": "Icon button",
-      "description": "A button that shows only an icon, with a required name and tooltip.",
+      "description": "The label you give the icon button doubles as its tooltip and its name for screen readers.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/button.json",
@@ -107,7 +107,7 @@
       "name": "button-group",
       "type": "registry:component",
       "title": "Button group",
-      "description": "Joins buttons, menus and inputs into one outline.",
+      "description": "Groups related buttons, menus and inputs inside one border.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -125,7 +125,7 @@
       "name": "action-bar",
       "type": "registry:component",
       "title": "Action bar",
-      "description": "Joined actions along the lower edge of a card, dialog or panel.",
+      "description": "A row of actions along the bottom of a card, dialog or panel.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -144,7 +144,7 @@
       "name": "menu",
       "type": "registry:component",
       "title": "Menu",
-      "description": "Actions that open from a button, with submenus, checks and shortcuts.",
+      "description": "A dropdown menu with keyboard shortcuts, checkboxes and submenus.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -168,7 +168,7 @@
       "name": "toggle",
       "type": "registry:component",
       "title": "Toggle",
-      "description": "One setting that is on or off, as text or as an icon, in two sizes.",
+      "description": "Turn a setting on or off with a text or icon button in either of two sizes.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -189,7 +189,7 @@
       "name": "link",
       "type": "registry:component",
       "title": "Link",
-      "description": "Text links in a sentence or on their own, to a new tab or to a file.",
+      "description": "A link for use in a sentence or on its own, with options for downloads and new tabs.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -211,7 +211,7 @@
       "name": "copy-button",
       "type": "registry:component",
       "title": "Copy button",
-      "description": "Copies a value and confirms in place. As an icon, with text, or beside the value.",
+      "description": "Copies text to the clipboard and confirms the copy beside the value or on the button itself.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -235,7 +235,7 @@
       "name": "split-button",
       "type": "registry:component",
       "title": "Split button",
-      "description": "A main action joined to a menu of related ones.",
+      "description": "Pairs a primary action with a dropdown menu of alternatives.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -257,7 +257,7 @@
       "name": "context-menu",
       "type": "registry:component",
       "title": "Context menu",
-      "description": "The actions for an item, on right click and long press.",
+      "description": "Right-click or long-press an item to see its available actions.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -276,7 +276,7 @@
       "name": "menubar",
       "type": "registry:component",
       "title": "Menubar",
-      "description": "Menus side by side in one bar, as in desktop software.",
+      "description": "A row of dropdown menus like the ones in a desktop app.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -297,7 +297,7 @@
       "name": "toolbar",
       "type": "registry:component",
       "title": "Toolbar",
-      "description": "Grouped tools in one bar. What does not fit moves into a menu.",
+      "description": "Groups tools in a row and moves any that don’t fit into a menu.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -323,7 +323,7 @@
       "name": "theme-switcher",
       "type": "registry:component",
       "title": "Theme switcher",
-      "description": "Light, dark or the same as the system, as a group or an icon menu.",
+      "description": "Choose light or dark mode, or follow the system setting. Use a button group or an icon menu.",
       "dependencies": [
         "@phosphor-icons/react"
       ],
@@ -346,7 +346,7 @@
       "name": "back-to-top",
       "type": "registry:component",
       "title": "Back to top",
-      "description": "A button that appears after scrolling down a long page.",
+      "description": "A button that appears after you scroll down and takes you back to the top of the page.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -368,7 +368,7 @@
       "name": "message",
       "type": "registry:component",
       "title": "Message",
-      "description": "A message from a person or an assistant, with files, text that is still arriving, and errors.",
+      "description": "A user or assistant message with attachments, streamed text and error states.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -394,7 +394,7 @@
       "name": "message-list",
       "type": "registry:component",
       "title": "Message list",
-      "description": "Keeps to the newest message, lets people scroll away, and separates the days.",
+      "description": "Follows the latest message until you scroll up to read earlier ones. Dividers separate days.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -419,7 +419,7 @@
       "name": "questionnaire",
       "type": "registry:component",
       "title": "Questionnaire",
-      "description": "A few questions asked one at a time, with choices, free text and a summary at the end.",
+      "description": "Presents one question at a time with choices or a text field, then summarizes the answers.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/action-bar.json",
@@ -493,7 +493,7 @@
       "name": "line-chart",
       "type": "registry:component",
       "title": "Line chart",
-      "description": "Change over time, for one or more series.",
+      "description": "Plot one or more series over time as lines or filled areas.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/chart.json",
@@ -533,7 +533,7 @@
       "name": "bar-chart",
       "type": "registry:component",
       "title": "Bar chart",
-      "description": "Amounts side by side, stacked or as shares, vertical or horizontal.",
+      "description": "Compare values with horizontal or vertical bars. Group them, stack them or show percentage shares.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/chart.json",
@@ -552,7 +552,7 @@
       "name": "donut-chart",
       "type": "registry:component",
       "title": "Donut chart",
-      "description": "The parts of a whole, with the total in the middle.",
+      "description": "Shows each category’s share of the total, with the total in the center.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -574,7 +574,7 @@
       "name": "sparkline",
       "type": "registry:component",
       "title": "Sparkline",
-      "description": "A small line, area or row of bars beside a figure.",
+      "description": "A miniature line, area or bar chart that fits beside a number.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -596,7 +596,7 @@
       "name": "select",
       "type": "registry:component",
       "title": "Select",
-      "description": "One choice from a list, inside one continuous outline.",
+      "description": "A dropdown for choosing one option. The open list shares a border with its trigger.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -618,7 +618,7 @@
       "name": "checkbox",
       "type": "registry:component",
       "title": "Checkbox",
-      "description": "On, off or partly on, alone or with a label and a note.",
+      "description": "A checkbox with an indeterminate state for partial selections. Add a label and help text if needed.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -638,7 +638,7 @@
       "name": "radio-group",
       "type": "registry:component",
       "title": "Radio group",
-      "description": "One choice from a short list that stays visible.",
+      "description": "A set of visible options that lets you choose one at a time.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -657,7 +657,7 @@
       "name": "switch",
       "type": "registry:component",
       "title": "Switch",
-      "description": "Turns a setting on or off right away.",
+      "description": "Turns a setting on or off immediately.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -676,7 +676,7 @@
       "name": "toggle-group",
       "type": "registry:component",
       "title": "Toggle group",
-      "description": "One contained group for switching between a few options.",
+      "description": "A row of toggle buttons for choosing among a few options.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -697,7 +697,7 @@
       "name": "checkbox-group",
       "type": "registry:component",
       "title": "Checkbox group",
-      "description": "Related checkboxes, with one that stands for all and groups inside groups.",
+      "description": "Groups related checkboxes and lets you select all at once, including nested groups.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -718,7 +718,7 @@
       "name": "combobox",
       "type": "registry:component",
       "title": "Combobox",
-      "description": "Type to find one choice in a long list, load it from a server, or add a new one.",
+      "description": "Type to filter a list of options, load matches from a server or add a new option.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -744,7 +744,7 @@
       "name": "multi-select",
       "type": "registry:component",
       "title": "Multi select",
-      "description": "Several choices from a searchable list, shown as tokens you can remove.",
+      "description": "Search for multiple items and remove individual selections without reopening the list.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -770,7 +770,7 @@
       "name": "slider",
       "type": "registry:component",
       "title": "Slider",
-      "description": "Picks a number or a range by dragging or with the arrow keys.",
+      "description": "Adjust a value or a range by dragging a handle or using the arrow keys.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -792,7 +792,7 @@
       "name": "radio-cards",
       "type": "registry:component",
       "title": "Radio cards",
-      "description": "Larger choices with a title, a note and a price, joined in one frame.",
+      "description": "Compare options side by side and select one. Each card can include a price and description.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -814,7 +814,7 @@
       "name": "chip-group",
       "type": "registry:component",
       "title": "Chip group",
-      "description": "Short filters to pick one or several, and chips that can be removed.",
+      "description": "Compact filters with single or multiple selection. Selected filters can appear as removable chips.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -837,7 +837,7 @@
       "name": "rating",
       "type": "registry:component",
       "title": "Rating",
-      "description": "Gives a rating with stars or half stars, and shows an average.",
+      "description": "Rate an item in whole or half stars, or display its average rating.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -859,7 +859,7 @@
       "name": "table",
       "type": "registry:component",
       "title": "Table",
-      "description": "Rows and columns that scroll sideways when they do not fit, with headers that sort.",
+      "description": "A table with sortable column headers and horizontal scrolling when the columns don’t fit.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -898,7 +898,7 @@
       "name": "calendar",
       "type": "registry:component",
       "title": "Calendar",
-      "description": "Picks one day, several days or a range, with prices, dots and days that are not free.",
+      "description": "Select individual dates or a range. Each day can show a price, a dot or an unavailable state.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -923,7 +923,7 @@
       "name": "date-picker",
       "type": "registry:component",
       "title": "Date picker",
-      "description": "A field for one date, typed in words or numbers or picked from a calendar.",
+      "description": "Type a date in words or numbers, or choose it from a calendar.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/calendar.json",
@@ -943,7 +943,7 @@
       "name": "date-field",
       "type": "registry:component",
       "title": "Date field",
-      "description": "A date, with or without a time, typed part by part in the order of the locale.",
+      "description": "Enter a date one segment at a time in the local date order. You can include a time.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -967,7 +967,7 @@
       "name": "time-picker",
       "type": "registry:component",
       "title": "Time picker",
-      "description": "A time of day, typed or picked from a list, in 12 or 24 hours.",
+      "description": "Type a time or choose one from a list in 12- or 24-hour format.",
       "dependencies": [
         "@phosphor-icons/react"
       ],
@@ -988,7 +988,7 @@
       "name": "relative-time",
       "type": "registry:component",
       "title": "Relative time",
-      "description": "How long ago something was, kept up to date, with the exact time on hover.",
+      "description": "Shows how long ago an event occurred and updates automatically. Hover for the exact time.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1051,7 +1051,7 @@
       "name": "card",
       "type": "registry:component",
       "title": "Card",
-      "description": "A frame for one subject, with joined actions or joined cells.",
+      "description": "Groups content about one subject. Add a row of actions or divide the card into cells.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1069,7 +1069,7 @@
       "name": "avatar",
       "type": "registry:component",
       "title": "Avatar",
-      "description": "A picture of a person, or their initials.",
+      "description": "Displays a profile picture or initials.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1088,7 +1088,7 @@
       "name": "badge",
       "type": "registry:component",
       "title": "Badge",
-      "description": "A small label for a status, a type or a count.",
+      "description": "A compact label for a status, category or count.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1106,7 +1106,7 @@
       "name": "separator",
       "type": "registry:component",
       "title": "Separator",
-      "description": "A thin line, with or without a word in the middle.",
+      "description": "A divider with an optional label in the center.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1125,7 +1125,7 @@
       "name": "kbd",
       "type": "registry:component",
       "title": "Key",
-      "description": "Shows keyboard keys and shortcuts.",
+      "description": "Shows individual keys and keyboard shortcuts.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1143,7 +1143,7 @@
       "name": "avatar-group",
       "type": "registry:component",
       "title": "Avatar group",
-      "description": "Several people in one row, with the rest folded into a list.",
+      "description": "A row of profile pictures with a list of people who don’t fit in the row.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1169,7 +1169,7 @@
       "name": "count-badge",
       "type": "registry:component",
       "title": "Count badge",
-      "description": "A number or a dot on the corner of an icon or avatar.",
+      "description": "Adds a count or notification dot to the corner of an icon or avatar.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1187,7 +1187,7 @@
       "name": "item",
       "type": "registry:component",
       "title": "Item",
-      "description": "A row with a picture, a title, a note and actions, alone or joined in a list.",
+      "description": "A row with an image, title, description and actions. Use it alone or in a list.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1206,7 +1206,7 @@
       "name": "description-list",
       "type": "registry:component",
       "title": "Description list",
-      "description": "Names and values in rows, columns, joined cells or a summary with a total.",
+      "description": "Displays label and value pairs in rows or columns. A summary can include a total.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1224,7 +1224,7 @@
       "name": "aspect-ratio",
       "type": "registry:component",
       "title": "Aspect ratio",
-      "description": "Keeps the shape of a picture or video while its width changes.",
+      "description": "Keeps an image or video in proportion as its container changes width.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1242,7 +1242,7 @@
       "name": "image",
       "type": "registry:component",
       "title": "Image",
-      "description": "A picture with reserved space, a fallback, a caption and a credit.",
+      "description": "Reserves space while an image loads and shows a fallback if it fails. Captions and credits are optional.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -1263,7 +1263,7 @@
       "name": "quote",
       "type": "registry:component",
       "title": "Quote",
-      "description": "A quotation with its source: in running text, framed, or pulled out of an article.",
+      "description": "A quotation with attribution, styled for inline use, a framed block or a pull quote.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1281,7 +1281,7 @@
       "name": "truncate",
       "type": "registry:component",
       "title": "Truncate",
-      "description": "Cuts long text at the end or in the middle and shows all of it on hover.",
+      "description": "Shortens text at the end or in the middle. Hover to read the full text.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1301,7 +1301,7 @@
       "name": "highlight",
       "type": "registry:component",
       "title": "Highlight",
-      "description": "Marks matching words in a text, ignoring case and accents.",
+      "description": "Highlights matching words regardless of capitalization or accents.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1319,7 +1319,7 @@
       "name": "expandable-text",
       "type": "registry:component",
       "title": "Expandable text",
-      "description": "The first lines of a longer text, with a button to read the rest.",
+      "description": "Shows a few lines of text and a button to reveal the rest.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1339,7 +1339,7 @@
       "name": "shimmer-text",
       "type": "registry:component",
       "title": "Shimmer text",
-      "description": "A quiet light over a short text while something runs.",
+      "description": "A moving highlight across a short message signals that work is in progress.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1357,7 +1357,7 @@
       "name": "translation",
       "type": "registry:component",
       "title": "Translation",
-      "description": "Shows all built-in texts in another language, from one list.",
+      "description": "Supply a dictionary of translations for built-in labels and messages. Missing entries stay in English.",
       "dependencies": [],
       "registryDependencies": [],
       "files": [
@@ -1372,7 +1372,7 @@
       "name": "code-block",
       "type": "registry:component",
       "title": "Code block",
-      "description": "Code with copy, line numbers, marked lines, a file name and simple coloring.",
+      "description": "Displays code with syntax highlighting and a copy button. Add a filename, line numbers or highlighted lines.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1396,7 +1396,7 @@
       "name": "prose",
       "type": "registry:component",
       "title": "Prose",
-      "description": "Styles for long text with headings, lists, tables, quotes, figures and code.",
+      "description": "Typography for long articles, including tables, figures, quotations and code samples.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1464,7 +1464,7 @@
       "name": "spinner",
       "type": "registry:component",
       "title": "Spinner",
-      "description": "Shows that something is loading.",
+      "description": "A loading indicator for tasks with no measurable progress.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1482,7 +1482,7 @@
       "name": "alert",
       "type": "registry:component",
       "title": "Alert",
-      "description": "A message in the page that informs, confirms, warns or reports a problem.",
+      "description": "An inline message for a confirmation, warning or error.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1505,7 +1505,7 @@
       "name": "toast",
       "type": "registry:component",
       "title": "Toast",
-      "description": "Short results in the corner, with an undo and running tasks.",
+      "description": "Brief notifications in the corner of the screen. Include an undo action or show progress on a task.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1528,7 +1528,7 @@
       "name": "banner",
       "type": "registry:component",
       "title": "Banner",
-      "description": "A line across the top for an announcement, a problem or planned work.",
+      "description": "A notice across the top of the page for announcements, outages or scheduled maintenance.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1548,7 +1548,7 @@
       "name": "progress",
       "type": "registry:component",
       "title": "Progress",
-      "description": "How far a task is, as a line, for known and unknown totals.",
+      "description": "A progress bar that can show a percentage or animate while the total is unknown.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1569,7 +1569,7 @@
       "name": "progress-circle",
       "type": "registry:component",
       "title": "Progress circle",
-      "description": "How far a task is, as a ring, for known and unknown totals.",
+      "description": "A circular progress indicator for tasks with or without a known total.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1591,7 +1591,7 @@
       "name": "meter",
       "type": "registry:component",
       "title": "Meter",
-      "description": "How much of a limit is used, with levels that change its color and say why.",
+      "description": "Shows how much of a limit you’ve used. The color and label change as you cross each threshold.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1614,7 +1614,7 @@
       "name": "skeleton",
       "type": "registry:component",
       "title": "Skeleton",
-      "description": "Shapes that hold the place of text, pictures and table rows while they load.",
+      "description": "Reserves space for text, images or table rows while the content loads.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1634,7 +1634,7 @@
       "name": "empty",
       "type": "registry:component",
       "title": "Empty",
-      "description": "Says what is missing and what to do next: nothing yet, nothing found, no access.",
+      "description": "Explain why a view is empty and offer a next step, such as clearing a search or requesting access.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1652,7 +1652,7 @@
       "name": "input",
       "type": "registry:component",
       "title": "Input",
-      "description": "A single line of text, in two sizes.",
+      "description": "A single-line text field in two sizes.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1671,7 +1671,7 @@
       "name": "textarea",
       "type": "registry:component",
       "title": "Textarea",
-      "description": "Several lines of text that can grow with the content.",
+      "description": "A multiline text field that can grow as you type.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1690,7 +1690,7 @@
       "name": "label",
       "type": "registry:component",
       "title": "Label",
-      "description": "Names a control outside a field.",
+      "description": "Gives a form control a visible name when you’re using it outside a Field.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -1708,7 +1708,7 @@
       "name": "field",
       "type": "registry:component",
       "title": "Field",
-      "description": "Connects a label, a control, a hint and an error.",
+      "description": "Associates an input with its label, help text and validation error.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1730,7 +1730,7 @@
       "name": "input-group",
       "type": "registry:component",
       "title": "Input group",
-      "description": "An input with icons, text or buttons inside the same outline.",
+      "description": "Place icons, buttons or fixed text inside the border of an input.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1751,7 +1751,7 @@
       "name": "number-field",
       "type": "registry:component",
       "title": "Number field",
-      "description": "A number with joined minus and plus, units, and a label that can be dragged.",
+      "description": "Adjust a number with the plus and minus buttons or by dragging the label. Units are optional.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1774,7 +1774,7 @@
       "name": "password-field",
       "type": "registry:component",
       "title": "Password field",
-      "description": "Shows and hides a password, and can name what a new one still needs.",
+      "description": "Lets you reveal a password and see which requirements it still needs to meet.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -1798,7 +1798,7 @@
       "name": "search-field",
       "type": "registry:component",
       "title": "Search field",
-      "description": "Search with a clear button and a shortcut, or one that grows from an icon.",
+      "description": "A search box with a clear button and keyboard shortcut. It can also expand from an icon.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -1823,7 +1823,7 @@
       "name": "otp-field",
       "type": "registry:component",
       "title": "One-time code field",
-      "description": "A short code in joined boxes that accepts typing, pasting and autofill.",
+      "description": "Enter a one-time code in separate boxes. Paste the whole code at once or use autofill.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -1845,7 +1845,7 @@
       "name": "form",
       "type": "registry:component",
       "title": "Form",
-      "description": "Checks its fields, lists every problem at the top, and shows sending and done.",
+      "description": "Validates fields and lists errors at the top. Shows when a submission is in progress or complete.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1884,7 +1884,7 @@
       "name": "file-upload",
       "type": "registry:component",
       "title": "File upload",
-      "description": "Drop or choose files, with limits stated first, progress, retry and remove.",
+      "description": "Shows the file limits before you choose or drop files. Track progress and retry or remove uploads.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1910,7 +1910,7 @@
       "name": "carousel",
       "type": "registry:component",
       "title": "Carousel",
-      "description": "Slides with buttons, arrow keys, swipe and a position, one or several in view.",
+      "description": "Show one or more slides at a time. Navigate with buttons, arrow keys or a swipe.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -1934,7 +1934,7 @@
       "name": "attachment",
       "type": "registry:component",
       "title": "Attachment",
-      "description": "A file with its type, size, state, preview and actions, as a row or a tile.",
+      "description": "A file row or tile with type, size and upload status, plus a preview and file actions.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -1961,7 +1961,7 @@
       "name": "tabs",
       "type": "registry:component",
       "title": "Tabs",
-      "description": "Switches between views in one place, across or down.",
+      "description": "Switch between views using a horizontal row or vertical list of tabs.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -2027,7 +2027,7 @@
       "name": "accordion",
       "type": "registry:component",
       "title": "Accordion",
-      "description": "Sections that open in place, one at a time or several, inside one frame.",
+      "description": "Expand several sections at once or keep one open at a time.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2047,7 +2047,7 @@
       "name": "collapsible",
       "type": "registry:component",
       "title": "Collapsible",
-      "description": "One part that opens and closes in place.",
+      "description": "A button reveals or hides a section of the page.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2067,7 +2067,7 @@
       "name": "breadcrumb",
       "type": "registry:component",
       "title": "Breadcrumb",
-      "description": "The path to the current page. Levels that do not fit move into a menu.",
+      "description": "Shows the path to the current page and moves intermediate links into a menu when space is tight.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2092,7 +2092,7 @@
       "name": "pagination",
       "type": "registry:component",
       "title": "Pagination",
-      "description": "Page numbers with a field for going to any page, a compact form, rows on a page, and a button that loads more.",
+      "description": "Jump to a page by number, change how many rows you see per page or load more results.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -2118,7 +2118,7 @@
       "name": "scroll-area",
       "type": "registry:component",
       "title": "Scroll area",
-      "description": "A part that scrolls with a thin bar and soft edges where there is more.",
+      "description": "A scrollable region with a thin scrollbar. Faded edges show where more content is available.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -2137,7 +2137,7 @@
       "name": "resizable",
       "type": "registry:component",
       "title": "Resizable",
-      "description": "Panes with an edge to drag or move with the arrow keys. A pane can close.",
+      "description": "Drag a divider or use the arrow keys to resize adjacent panes. Panes can also collapse.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -2155,7 +2155,7 @@
       "name": "stepper",
       "type": "registry:component",
       "title": "Stepper",
-      "description": "The steps of one task, across or down: done, current, upcoming or with an error.",
+      "description": "A horizontal or vertical sequence of steps that shows progress and flags errors.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -2177,7 +2177,7 @@
       "name": "skip-link",
       "type": "registry:component",
       "title": "Skip link",
-      "description": "The first stop of the Tab key. It jumps past the header to the content.",
+      "description": "The first link in the tab order takes keyboard users straight to the main content.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
@@ -2197,7 +2197,7 @@
       "name": "navigation-menu",
       "type": "registry:component",
       "title": "Navigation menu",
-      "description": "Site menus whose panels hold links, pictures and columns. Opens on hover or by a click.",
+      "description": "Open a site menu on hover or click. Panels can include images and multiple columns of links.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2221,7 +2221,7 @@
       "name": "sidebar",
       "type": "registry:component",
       "title": "Sidebar",
-      "description": "The main menu beside an app, with groups and nested rows. It folds to icons, or a drawer on phones.",
+      "description": "Groups an app’s navigation links in a collapsible sidebar. On phones it opens in a drawer.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2249,7 +2249,7 @@
       "name": "dialog",
       "type": "registry:component",
       "title": "Dialog",
-      "description": "A window over the page. Long content scrolls and the actions stay in view.",
+      "description": "A modal window with scrollable content. Its action buttons stay in view.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2272,7 +2272,7 @@
       "name": "popover",
       "type": "registry:component",
       "title": "Popover",
-      "description": "A small panel that grows out of the button that opened it.",
+      "description": "A small panel anchored to the button that opens it.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -2294,7 +2294,7 @@
       "name": "tooltip",
       "type": "registry:component",
       "title": "Tooltip",
-      "description": "Names a control on hover and keyboard focus.",
+      "description": "Shows a control’s label on hover or keyboard focus.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -2386,7 +2386,7 @@
       "name": "alert-dialog",
       "type": "registry:component",
       "title": "Alert dialog",
-      "description": "Asks before something that matters. A press outside does not close it.",
+      "description": "Asks for confirmation before an action. Clicking outside the dialog won’t dismiss it.",
       "dependencies": [
         "@base-ui/react"
       ],
@@ -2407,7 +2407,7 @@
       "name": "drawer",
       "type": "registry:component",
       "title": "Drawer",
-      "description": "A panel from any edge of the screen. Swipe to close, snap points and nesting.",
+      "description": "A panel that slides in from any screen edge. Supports swipe gestures, snap points and nested drawers.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2430,7 +2430,7 @@
       "name": "hover-card",
       "type": "registry:component",
       "title": "Hover card",
-      "description": "A preview of a person, link or record on hover and focus.",
+      "description": "Preview a profile, link or record on hover or keyboard focus.",
       "dependencies": [
         "@base-ui/react",
         "clsx",
@@ -2449,7 +2449,7 @@
       "name": "command",
       "type": "registry:component",
       "title": "Command",
-      "description": "Search and run anything, with groups, shortcuts and nested lists.",
+      "description": "Search and run commands from a palette with shortcuts, groups and nested menus.",
       "dependencies": [
         "@base-ui/react",
         "@phosphor-icons/react",
@@ -2477,7 +2477,7 @@
       "name": "info-tip",
       "type": "registry:component",
       "title": "Info tip",
-      "description": "A small button that explains a term next to it.",
+      "description": "A button beside an unfamiliar term opens a short explanation.",
       "dependencies": [
         "@phosphor-icons/react",
         "clsx",
@@ -2498,7 +2498,7 @@
       "name": "confirm-popover",
       "type": "registry:component",
       "title": "Confirm popover",
-      "description": "A short question that grows out of the button that caused it.",
+      "description": "Asks for confirmation next to the button you pressed.",
       "dependencies": [],
       "registryDependencies": [
         "https://elegance.dev/r/action-bar.json",
@@ -2518,7 +2518,7 @@
       "name": "loading-overlay",
       "type": "registry:component",
       "title": "Loading overlay",
-      "description": "Covers one panel or the whole page while it works, with an optional cancel.",
+      "description": "Covers a panel or page while it loads. You can include a cancel button.",
       "dependencies": [
         "clsx",
         "tailwind-merge"
